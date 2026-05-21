@@ -1,0 +1,7 @@
+mevn =
+
+1.mongo db
+2.express 
+3.vue js
+3.node js
+
